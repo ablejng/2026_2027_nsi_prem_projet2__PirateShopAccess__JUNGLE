@@ -33,6 +33,3 @@ def charger(nom_fichier):
         ))
 
     return fleurs 
-
-
-def 
