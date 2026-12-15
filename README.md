@@ -1,1 +1,1 @@
-# 2026_2027_nsi_prem_projet2_ElJeton_JUNGLE
+# 2026_2027_nsi_prem_projet2_PirateShopAccess_JUNGLE
