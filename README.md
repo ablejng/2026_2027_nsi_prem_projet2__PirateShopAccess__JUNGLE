@@ -1,2 +1,15 @@
 # 2026_2027_nsi_prem_projet2_PirateShopAccess_JUNGLE
-On fait un jeu type space invader sauf que le vaisseau ne tire pas sur des aliens/asteroides mais plutot sur des cellules cancereuses (pour etre dans le theme de la santé). Il faut plusieurs niveaux avec different type de cellules (des normales qui attaque simplement, des plus speciales et donc plus rare qui sont plus dure a tuer masi donnent plus de récompense et un boss de fin de niveaux qui a beaucoup de vie) ainsi qu'un moyen d'avoir des récompenses(en tuant des cellules et en finissant des niveaux par exemple)pour pouvoir améliorer le vaisseau dans plusieurs catégorie(pv et attaques....)
+C fruit ninja le jeu
+spawn_cell()------->Fait apparaître les cellules.
+
+move_cells()------->Gère leur déplacement.
+
+draw_cells()------->Affiche les cellules.
+
+check_collision()-->Vérifie si la souris touche une cellule.
+
+destroy_cell()----->Détruit une cellule touchée.
+
+update_score()----->Actualise le score.
+
+game_over()-------->Termine la partie.
