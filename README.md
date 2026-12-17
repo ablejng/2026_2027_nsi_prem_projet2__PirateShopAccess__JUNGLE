@@ -15,4 +15,4 @@ update_score()----->Actualise le score.
 game_over()-------->Termine la partie.
 
 
-je fais les trois derniers
+je fais les trois derniers (tristan)
